@@ -2,7 +2,7 @@
 
 Reference figures for the **Where It Went** spending analyser.
 
-When you press **Check for updated figures** in the app's Savings tab, the app downloads [`reference.json`](reference.json) from this repository. The download is one-way: the app sends nothing about you or your statements.
+The app downloads [`reference.json`](reference.json) from this repository about once a week when it opens, or when you press **Check now** in its Savings tab. The download is one-way: the app sends nothing about you or your statements.
 
 The file contains only general, public UK figures:
 
@@ -18,7 +18,7 @@ The file contains only general, public UK figures:
 2. Change the `"updated"` date to today (format `YYYY-MM-DD`). The app only replaces its figures with a file dated the same or later than the one it has.
 3. Commit the change to the `main` branch.
 
-Copies of the app pick up the new file the next time someone presses **Check for updated figures**. GitHub can take a few minutes to serve the new version.
+Copies of the app pick up the new file at their next weekly check, or straight away with **Check now**. GitHub can take a few minutes to serve the new version.
 
 ### When figures change
 
