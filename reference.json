@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "updated": "2026-10-26",
+  "household": {
+    "average_size": 2.36,
+    "source": "Office for National Statistics, Families and households in the UK: 2025",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/bulletins/familiesandhouseholds/latest"
+  },
+  "spending": {
+    "period": "April 2024 to March 2025",
+    "source": "Office for National Statistics, Family spending in the UK: April 2024 to March 2025 (released 11 June 2026)",
+    "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/april2024tomarch2025",
+    "note": "Average UK household, converted from weekly to monthly (x52/12). Groceries and transport are checked against the ONS bulletin; the other categories come from ONS Workbook 1 Table A1 as compiled by myri.money.",
+    "categories": [
+      {
+        "label": "Groceries",
+        "app_categories": [
+          "Groceries"
+        ],
+        "monthly": 319.37,
+        "note": "food and non-alcoholic drinks"
+      },
+      {
+        "label": "Eating out & takeaways",
+        "app_categories": [
+          "Eating Out & Takeaway"
+        ],
+        "monthly": 150
+      },
+      {
+        "label": "Transport & car",
+        "app_categories": [
+          "Transport",
+          "Fuel & Car"
+        ],
+        "monthly": 254,
+        "note": "running costs, fares and fuel; excludes buying a vehicle"
+      },
+      {
+        "label": "Subscriptions & streaming",
+        "app_categories": [
+          "Subscriptions & Streaming"
+        ],
+        "monthly": 42
+      },
+      {
+        "label": "Leisure & entertainment",
+        "app_categories": [
+          "Entertainment & Leisure"
+        ],
+        "monthly": 160
+      },
+      {
+        "label": "Holidays & travel",
+        "app_categories": [
+          "Travel & Holidays"
+        ],
+        "monthly": 217
+      },
+      {
+        "label": "Insurance",
+        "app_categories": [
+          "Insurance"
+        ],
+        "monthly": 109
+      },
+      {
+        "label": "Health & personal care",
+        "app_categories": [
+          "Health & Fitness"
+        ],
+        "monthly": 109
+      }
+    ]
+  },
+  "energy_price_cap": {
+    "period": "1 October to 31 December 2026",
+    "annual_typical": 1723,
+    "description": "typical household using electricity and gas, paying by Direct Debit",
+    "next_change": "1 January 2027 (new level announced by 25 November 2026)",
+    "source": "Ofgem, Energy price cap will rise by 4% from October 2026",
+    "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-will-rise-4-october-2026"
+  },
+  "update_url": "https://raw.githubusercontent.com/mattvenus/where-it-went-figures/main/reference.json"
+}
