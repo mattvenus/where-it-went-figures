@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-10-26",
+  "updated": "2026-11-28",
   "household": {
     "average_size": 2.36,
     "source": "Office for National Statistics, Families and households in the UK: 2025",
@@ -74,12 +74,12 @@
     ]
   },
   "energy_price_cap": {
-    "period": "1 October to 31 December 2026",
-    "annual_typical": 1723,
+    "period": "1 January to 31 March 2027",
+    "annual_typical": 2166,
     "description": "typical household using electricity and gas, paying by Direct Debit",
-    "next_change": "1 January 2027 (new level announced by 25 November 2026)",
-    "source": "Ofgem, Energy price cap will rise by 4% from October 2026",
-    "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-will-rise-4-october-2026"
+    "next_change": "1 April 2027 (new level announced by 23 February 2027)",
+    "source": "Ofgem, Energy price cap to rise by 26% from January 2027",
+    "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
   },
   "update_url": "https://raw.githubusercontent.com/mattvenus/where-it-went-figures/main/reference.json"
 }
